@@ -259,10 +259,12 @@ def get_recommendations_from_likes(df, liked_ids, X_scaled, scaler, top_n=5):
     return df_sim
 
 # ------------------------ Helpers ------------------------
+# Creation of the spotify link for the selected songs
 def make_spotify_link(name, artists):
     q = urllib.parse.quote(f"{name} {artists}")
     return f"https://open.spotify.com/search/{q}"
 
+# Creation of the youtube link for the selected songs
 def make_youtube_link(name, artists):
     q = urllib.parse.quote(f"{name} {artists}")
     return f"https://www.youtube.com/results?search_query={q}"
