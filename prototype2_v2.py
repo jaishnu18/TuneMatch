@@ -217,11 +217,12 @@ def build_index(X_scaled, n_neighbors, metric):
     return nn
 
 # ------------------------ Recommendation ------------------------
+# Creation of the spotify link for the selected songs
 def make_spotify_link(name, artists):
     q = urllib.parse.quote(f"{name} {artists}")
     return f"https://open.spotify.com/search/{q}"
 
-
+# Creation of the youtube link for the selected songs
 def make_youtube_link(name, artists):
     q = urllib.parse.quote(f"{name} {artists}")
     return f"https://www.youtube.com/results?search_query={q}"
